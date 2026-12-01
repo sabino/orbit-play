@@ -1,0 +1,5 @@
+#!/bin/sh
+set -e
+if [ "$1" = remove ] && command -v uicache >/dev/null 2>&1; then
+    uicache -u /Applications/XboxCloud.app || true
+fi

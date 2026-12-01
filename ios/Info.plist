@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>pro.sabino.xcloud-ipad</string>
+<key>CFBundleName</key><string>Orbit Play</string>
+<key>CFBundleDisplayName</key><string>Orbit Play</string>
+<key>CFBundleExecutable</key><string>XboxCloud</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>7</string>
+<key>CFBundleShortVersionString</key><string>0.5.0</string>
+<key>MinimumOSVersion</key><string>9.0</string>
+<key>CFBundleIcons~ipad</key><dict><key>CFBundlePrimaryIcon</key><dict>
+<key>CFBundleIconFiles</key><array><string>Orbit76</string></array>
+<key>UIPrerenderedIcon</key><true/>
+</dict></dict>
+<key>UIDeviceFamily</key><array><integer>2</integer></array>
+<key>UIRequiresFullScreen</key><true/>
+<key>UISupportedInterfaceOrientations</key><array>
+<string>UIInterfaceOrientationLandscapeLeft</string>
+<string>UIInterfaceOrientationLandscapeRight</string>
+</array>
+<key>CFBundleURLTypes</key><array><dict>
+<key>CFBundleURLSchemes</key><array><string>sabinoxcloudpad</string></array>
+</dict></array>
+</dict></plist>

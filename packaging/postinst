@@ -1,0 +1,5 @@
+#!/bin/sh
+set -e
+if [ "$1" = configure ] && command -v uicache >/dev/null 2>&1; then
+    uicache -p /Applications/XboxCloud.app || true
+fi

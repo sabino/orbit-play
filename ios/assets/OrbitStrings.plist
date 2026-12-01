@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>es</key>
+	<dict>
+		<key>%lu accounts</key>
+		<string>%lu cuentas</string>
+		<key>Account</key>
+		<string>Cuenta</string>
+		<key>Account sign-in is required. Open Accounts.</key>
+		<string>Hace falta iniciar sesión. Abre Cuentas.</string>
+		<key>Accounts</key>
+		<string>Cuentas</string>
+		<key>Accounts with access to this title</key>
+		<string>Cuentas con acceso a este juego</string>
+		<key>Add account</key>
+		<string>Agregar cuenta</string>
+		<key>AirPlay &amp; external display</key>
+		<string>AirPlay y pantalla externa</string>
+		<key>Amber</key>
+		<string>Ámbar</string>
+		<key>App language</key>
+		<string>Idioma de la aplicación</string>
+		<key>Appearance</key>
+		<string>Apariencia</string>
+		<key>Aqua</key>
+		<string>Aguamarina</string>
+		<key>Authenticating...</key>
+		<string>Autenticando…</string>
+		<key>Automatic</key>
+		<string>Automático</string>
+		<key>Big Picture</key>
+		<string>Big Picture</string>
+		<key>Bottom dock</key>
+		<string>Controles inferiores</string>
+		<key>Browse library</key>
+		<string>Explorar la biblioteca</string>
+		<key>Cancel</key>
+		<string>Cancelar</string>
+		<key>Changes Store titles and descriptions when a translation is available.</key>
+		<string>Cambia los títulos y las descripciones de la Tienda cuando hay traducción disponible.</string>
+		<key>Choose an AirPlay display in Control Center and turn on Mirroring. Game only sends the picture to a connected display and leaves your controls on the iPad.</key>
+		<string>Elige una pantalla AirPlay en el Centro de control y activa la duplicación. Solo el juego envía la imagen a la pantalla conectada y deja los controles en el iPad.</string>
+		<key>Compact overlay</key>
+		<string>Superposición compacta</string>
+		<key>Controls</key>
+		<string>Controles</string>
+		<key>Could not start the Xbox Cloud stream.</key>
+		<string>No se pudo iniciar la transmisión de Xbox Cloud.</string>
+		<key>Default</key>
+		<string>Predeterminada</string>
+		<key>Done</key>
+		<string>Listo</string>
+		<key>End stream</key>
+		<string>Finalizar transmisión</string>
+		<key>Favorite</key>
+		<string>Añadir a favoritos</string>
+		<key>Favorites first</key>
+		<string>Favoritos primero</string>
+		<key>Fullscreen library</key>
+		<string>Biblioteca en pantalla completa</string>
+		<key>Game details</key>
+		<string>Detalles del juego</string>
+		<key>Game information language</key>
+		<string>Idioma de la información de juegos</string>
+		<key>Game only</key>
+		<string>Solo el juego</string>
+		<key>Game picture</key>
+		<string>Imagen del juego</string>
+		<key>Game picture on external display</key>
+		<string>Imagen del juego en la pantalla externa</string>
+		<key>Guide</key>
+		<string>Guía</string>
+		<key>Handshaking...</key>
+		<string>Estableciendo conexión…</string>
+		<key>Hidden</key>
+		<string>Oculto</string>
+		<key>Hide this library</key>
+		<string>Ocultar esta biblioteca</string>
+		<key>Language</key>
+		<string>Idioma</string>
+		<key>Last played on this iPad</key>
+		<string>Jugados recientemente en este iPad</string>
+		<key>Lavender</key>
+		<string>Lavanda</string>
+		<key>Library</key>
+		<string>Biblioteca</string>
+		<key>Library view</key>
+		<string>Vista de biblioteca</string>
+		<key>List</key>
+		<string>Lista</string>
+		<key>Loading Microsoft Store details…</key>
+		<string>Cargando información de Microsoft Store…</string>
+		<key>Loading cloud libraries…</key>
+		<string>Cargando bibliotecas en la nube…</string>
+		<key>Loading cover art and release dates…</key>
+		<string>Cargando portadas y fechas de lanzamiento…</string>
+		<key>Microsoft HTTPS connection verified.</key>
+		<string>Conexión HTTPS con Microsoft verificada.</string>
+		<key>Microsoft account</key>
+		<string>Cuenta de Microsoft</string>
+		<key>Microsoft returned an error.</key>
+		<string>Microsoft devolvió un error.</string>
+		<key>Mint</key>
+		<string>Menta</string>
+		<key>Mirror iPad</key>
+		<string>Duplicar iPad</string>
+		<key>Name A–Z</key>
+		<string>Nombre A–Z</string>
+		<key>Name Z–A</key>
+		<string>Nombre Z–A</string>
+		<key>Negotiating connection...</key>
+		<string>Negociando la conexión…</string>
+		<key>Newest release</key>
+		<string>Lanzamientos más recientes</string>
+		<key>No favorites match this view.</key>
+		<string>No hay favoritos en esta vista.</string>
+		<key>No matching games.</key>
+		<string>No se encontraron juegos.</string>
+		<key>No playable games in the visible libraries.</key>
+		<string>No hay juegos disponibles en las bibliotecas visibles.</string>
+		<key>Off</key>
+		<string>Desactivado</string>
+		<key>Oldest release</key>
+		<string>Lanzamientos más antiguos</string>
+		<key>On</key>
+		<string>Activado</string>
+		<key>On another device, open %@ and enter this code.</key>
+		<string>En otro dispositivo, abre %@ e introduce este código.</string>
+		<key>Open game</key>
+		<string>Abrir juego</string>
+		<key>Open game details before playing</key>
+		<string>Abrir detalles antes de jugar</string>
+		<key>Options</key>
+		<string>Opciones</string>
+		<key>Owned</key>
+		<string>Comprado</string>
+		<key>Play</key>
+		<string>Jugar</string>
+		<key>Play with account</key>
+		<string>Elegir cuenta para jugar</string>
+		<key>Played %@</key>
+		<string>Jugado el %@</string>
+		<key>Preferences</key>
+		<string>Preferencias</string>
+		<key>Preview controls</key>
+		<string>Vista previa de los controles</string>
+		<key>Reconnecting...</key>
+		<string>Reconectando…</string>
+		<key>Reload libraries</key>
+		<string>Volver a cargar las bibliotecas</string>
+		<key>Remove account</key>
+		<string>Quitar cuenta</string>
+		<key>Remove this sign-in?</key>
+		<string>¿Quitar esta cuenta?</string>
+		<key>Requesting Xbox Cloud session…</key>
+		<string>Solicitando una sesión de Xbox Cloud…</string>
+		<key>Requesting a Microsoft sign-in code…</key>
+		<string>Solicitando un código de inicio de sesión de Microsoft…</string>
+		<key>Requesting a session...</key>
+		<string>Solicitando una sesión…</string>
+		<key>Resume game</key>
+		<string>Volver al juego</string>
+		<key>Rose</key>
+		<string>Rosa</string>
+		<key>Saved sign-ins</key>
+		<string>Cuentas guardadas</string>
+		<key>Search cloud games</key>
+		<string>Buscar juegos en la nube</string>
+		<key>Session ended</key>
+		<string>Sesión finalizada</string>
+		<key>Show all games</key>
+		<string>Mostrar todos los juegos</string>
+		<key>Show favorite games</key>
+		<string>Mostrar juegos favoritos</string>
+		<key>Show favorites only</key>
+		<string>Mostrar solo favoritos</string>
+		<key>Show this library</key>
+		<string>Mostrar esta biblioteca</string>
+		<key>Side rails</key>
+		<string>Controles laterales</string>
+		<key>Sign in again</key>
+		<string>Volver a iniciar sesión</string>
+		<key>Sign in with Microsoft</key>
+		<string>Iniciar sesión con Microsoft</string>
+		<key>Sign in with Microsoft to open your cloud library.</key>
+		<string>Inicia sesión con Microsoft para abrir tu biblioteca en la nube.</string>
+		<key>Sign-in cancelled.</key>
+		<string>Inicio de sesión cancelado.</string>
+		<key>Signed in. Loading cloud libraries…</key>
+		<string>Sesión iniciada. Cargando bibliotecas en la nube…</string>
+		<key>Signing in to xCloud...</key>
+		<string>Iniciando sesión en Xbox Cloud…</string>
+		<key>Skip game details</key>
+		<string>Omitir detalles del juego</string>
+		<key>Some accounts unavailable</key>
+		<string>Algunas cuentas no están disponibles</string>
+		<key>Some libraries could not load. Check Accounts or reload.</key>
+		<string>No se pudieron cargar algunas bibliotecas. Revisa las cuentas o vuelve a cargar.</string>
+		<key>Sort</key>
+		<string>Ordenar</string>
+		<key>Sort games</key>
+		<string>Ordenar juegos</string>
+		<key>Spotlight</key>
+		<string>Destacados</string>
+		<key>System</key>
+		<string>Sistema</string>
+		<key>The Microsoft Store has no description for this listing.</key>
+		<string>Microsoft Store no tiene una descripción para este juego.</string>
+		<key>The Xbox Cloud stream ended with an error.</key>
+		<string>La transmisión de Xbox Cloud terminó con un error.</string>
+		<key>Theme</key>
+		<string>Tema</string>
+		<key>Tiles</key>
+		<string>Portadas</string>
+		<key>Touch controls</key>
+		<string>Controles táctiles</string>
+		<key>Use as default</key>
+		<string>Usar como predeterminada</string>
+		<key>View</key>
+		<string>Vista</string>
+		<key>Waiting for a server...</key>
+		<string>Esperando un servidor…</string>
+		<key>With ads</key>
+		<string>Con anuncios</string>
+		<key>Xbox Cloud could not complete the request.</key>
+		<string>Xbox Cloud no pudo completar la solicitud.</string>
+		<key>Xbox Cloud ended the session.</key>
+		<string>Xbox Cloud finalizó la sesión.</string>
+		<key>You can add this Microsoft account again at any time.</key>
+		<string>Puedes volver a agregar esta cuenta de Microsoft en cualquier momento.</string>
+		<key>cloud game</key>
+		<string>juego en la nube</string>
+		<key>cloud games</key>
+		<string>juegos en la nube</string>
+		<key>favorite</key>
+		<string>favorito</string>
+		<key>favorites</key>
+		<string>favoritos</string>
+		<key>saved login expired; please sign in again</key>
+		<string>La sesión caducó. Vuelve a iniciar sesión.</string>
+		<key>★  Favorited</key>
+		<string>★  En favoritos</string>
+		<key>★ Favorites</key>
+		<string>★ Favoritos</string>
+		<key>☆  Favorite</key>
+		<string>☆  Añadir a favoritos</string>
+		<key>☆ Favorites</key>
+		<string>☆ Favoritos</string>
+		<key>Streaming</key>
+		<string>Streaming</string>
+		<key>Resolution</key>
+		<string>Resolución</string>
+		<key>Frame rate</key>
+		<string>Frecuencia de cuadros</string>
+		<key>Video bitrate</key>
+		<string>Tasa de bits de video</string>
+		<key>Nerd stats</key>
+		<string>Estadísticas avanzadas</string>
+		<key>Stats</key>
+		<string>Estadísticas</string>
+		<key>Applies to the next stream. Xbox Cloud determines the delivered quality.</key>
+		<string>Se aplica a la próxima transmisión. Xbox Cloud determina la calidad recibida.</string>
+		<key>Wi-Fi signal · %@</key>
+		<string>Señal Wi-Fi · %@</string>
+		<key>Unavailable</key>
+		<string>No disponible</string>
+		<key>Waiting for stream data</key>
+		<string>Esperando datos de la transmisión</string>
+		<key>No video packets for %.1f s</key>
+		<string>Sin paquetes de video durante %.1f s</string>
+		<key>Packet loss %@ · %u dropped frames</key>
+		<string>Pérdida de paquetes %@ · %u cuadros descartados</string>
+		<key>Leave game</key>
+		<string>Salir del juego</string>
+		<key>End this streaming session?</key>
+		<string>¿Terminar esta transmisión?</string>
+		<key>Stop casting</key>
+		<string>Dejar de transmitir</string>
+		<key>Connecting…</key>
+		<string>Conectando…</string>
+		<key>Choose a display</key>
+		<string>Elige una pantalla</string>
+		<key>No Chromecast found on this network.</key>
+		<string>No se encontró un Chromecast en esta red.</string>
+		<key>Game picture on Chromecast</key>
+		<string>Imagen del juego en Chromecast</string>
+		<key>Cast receiver timed out.</key>
+		<string>Se agotó el tiempo de espera de Chromecast.</string>
+		<key>Cast receiver disconnected.</key>
+		<string>Chromecast se desconectó.</string>
+		<key>Cast receiver stopped acknowledging video.</key>
+		<string>Chromecast dejó de recibir el video.</string>
+		<key>Could not reach the Cast receiver.</key>
+		<string>No se pudo conectar al Chromecast.</string>
+		<key>The receiver could not start mirroring.</key>
+		<string>Chromecast no pudo iniciar la transmisión.</string>
+		<key>The receiver rejected H.264 and Opus.</key>
+		<string>Chromecast rechazó H.264 y Opus.</string>
+		<key>Could not open the Cast connection.</key>
+		<string>No se pudo abrir la conexión con Chromecast.</string>
+		<key>Connect to %@</key>
+		<string>Conectar con %@</string>
+		<key>Enter IP address</key>
+		<string>Escribir dirección IP</string>
+		<key>No Chromecast found automatically.</key>
+		<string>No se encontró un Chromecast automáticamente.</string>
+		<key>Enter the Chromecast's IPv4 address on this network.</key>
+		<string>Escribe la dirección IPv4 del Chromecast en esta red.</string>
+		<key>Connect</key>
+		<string>Conectar</string>
+		<key>Enter a valid IPv4 address.</key>
+		<string>Escribe una dirección IPv4 válida.</string>
+		<key>Connect via USB relay</key>
+		<string>Conectar vía USB</string>
+	</dict>
+	<key>pt</key>
+	<dict>
+		<key>%lu accounts</key>
+		<string>%lu contas</string>
+		<key>Account</key>
+		<string>Conta</string>
+		<key>Account sign-in is required. Open Accounts.</key>
+		<string>É preciso entrar na conta. Abra Contas.</string>
+		<key>Accounts</key>
+		<string>Contas</string>
+		<key>Accounts with access to this title</key>
+		<string>Contas com acesso a este jogo</string>
+		<key>Add account</key>
+		<string>Adicionar conta</string>
+		<key>AirPlay &amp; external display</key>
+		<string>AirPlay e tela externa</string>
+		<key>Amber</key>
+		<string>Âmbar</string>
+		<key>App language</key>
+		<string>Idioma do aplicativo</string>
+		<key>Appearance</key>
+		<string>Aparência</string>
+		<key>Aqua</key>
+		<string>Água-marinha</string>
+		<key>Authenticating...</key>
+		<string>Autenticando…</string>
+		<key>Automatic</key>
+		<string>Automático</string>
+		<key>Big Picture</key>
+		<string>Big Picture</string>
+		<key>Bottom dock</key>
+		<string>Controles inferiores</string>
+		<key>Browse library</key>
+		<string>Navegar na biblioteca</string>
+		<key>Cancel</key>
+		<string>Cancelar</string>
+		<key>Changes Store titles and descriptions when a translation is available.</key>
+		<string>Altera os títulos e as descrições da Loja quando há tradução disponível.</string>
+		<key>Choose an AirPlay display in Control Center and turn on Mirroring. Game only sends the picture to a connected display and leaves your controls on the iPad.</key>
+		<string>Escolha uma tela AirPlay na Central de Controle e ative o espelhamento. Somente o jogo envia a imagem à tela conectada e mantém os controles no iPad.</string>
+		<key>Compact overlay</key>
+		<string>Sobreposição compacta</string>
+		<key>Controls</key>
+		<string>Controles</string>
+		<key>Could not start the Xbox Cloud stream.</key>
+		<string>Não foi possível iniciar a transmissão do Xbox Cloud.</string>
+		<key>Default</key>
+		<string>Padrão</string>
+		<key>Done</key>
+		<string>Concluir</string>
+		<key>End stream</key>
+		<string>Encerrar transmissão</string>
+		<key>Favorite</key>
+		<string>Favoritar</string>
+		<key>Favorites first</key>
+		<string>Favoritos primeiro</string>
+		<key>Fullscreen library</key>
+		<string>Biblioteca em tela cheia</string>
+		<key>Game details</key>
+		<string>Detalhes do jogo</string>
+		<key>Game information language</key>
+		<string>Idioma das informações dos jogos</string>
+		<key>Game only</key>
+		<string>Somente o jogo</string>
+		<key>Game picture</key>
+		<string>Imagem do jogo</string>
+		<key>Game picture on external display</key>
+		<string>Imagem do jogo na tela externa</string>
+		<key>Guide</key>
+		<string>Guia</string>
+		<key>Handshaking...</key>
+		<string>Estabelecendo conexão…</string>
+		<key>Hidden</key>
+		<string>Oculto</string>
+		<key>Hide this library</key>
+		<string>Ocultar esta biblioteca</string>
+		<key>Language</key>
+		<string>Idioma</string>
+		<key>Last played on this iPad</key>
+		<string>Jogos recentes neste iPad</string>
+		<key>Lavender</key>
+		<string>Lavanda</string>
+		<key>Library</key>
+		<string>Biblioteca</string>
+		<key>Library view</key>
+		<string>Exibição da biblioteca</string>
+		<key>List</key>
+		<string>Lista</string>
+		<key>Loading Microsoft Store details…</key>
+		<string>Carregando informações da Microsoft Store…</string>
+		<key>Loading cloud libraries…</key>
+		<string>Carregando bibliotecas na nuvem…</string>
+		<key>Loading cover art and release dates…</key>
+		<string>Carregando capas e datas de lançamento…</string>
+		<key>Microsoft HTTPS connection verified.</key>
+		<string>Conexão HTTPS com a Microsoft verificada.</string>
+		<key>Microsoft account</key>
+		<string>Conta Microsoft</string>
+		<key>Microsoft returned an error.</key>
+		<string>A Microsoft retornou um erro.</string>
+		<key>Mint</key>
+		<string>Menta</string>
+		<key>Mirror iPad</key>
+		<string>Espelhar iPad</string>
+		<key>Name A–Z</key>
+		<string>Nome A–Z</string>
+		<key>Name Z–A</key>
+		<string>Nome Z–A</string>
+		<key>Negotiating connection...</key>
+		<string>Negociando a conexão…</string>
+		<key>Newest release</key>
+		<string>Lançamentos mais recentes</string>
+		<key>No favorites match this view.</key>
+		<string>Nenhum favorito nesta exibição.</string>
+		<key>No matching games.</key>
+		<string>Nenhum jogo encontrado.</string>
+		<key>No playable games in the visible libraries.</key>
+		<string>Nenhum jogo disponível nas bibliotecas visíveis.</string>
+		<key>Off</key>
+		<string>Desativado</string>
+		<key>Oldest release</key>
+		<string>Lançamentos mais antigos</string>
+		<key>On</key>
+		<string>Ativado</string>
+		<key>On another device, open %@ and enter this code.</key>
+		<string>Em outro dispositivo, abra %@ e digite este código.</string>
+		<key>Open game</key>
+		<string>Abrir jogo</string>
+		<key>Open game details before playing</key>
+		<string>Abrir detalhes antes de jogar</string>
+		<key>Options</key>
+		<string>Opções</string>
+		<key>Owned</key>
+		<string>Comprado</string>
+		<key>Play</key>
+		<string>Jogar</string>
+		<key>Play with account</key>
+		<string>Escolher conta para jogar</string>
+		<key>Played %@</key>
+		<string>Jogado em %@</string>
+		<key>Preferences</key>
+		<string>Preferências</string>
+		<key>Preview controls</key>
+		<string>Prévia dos controles</string>
+		<key>Reconnecting...</key>
+		<string>Reconectando…</string>
+		<key>Reload libraries</key>
+		<string>Recarregar bibliotecas</string>
+		<key>Remove account</key>
+		<string>Remover conta</string>
+		<key>Remove this sign-in?</key>
+		<string>Remover esta conta?</string>
+		<key>Requesting Xbox Cloud session…</key>
+		<string>Solicitando uma sessão do Xbox Cloud…</string>
+		<key>Requesting a Microsoft sign-in code…</key>
+		<string>Solicitando um código de login da Microsoft…</string>
+		<key>Requesting a session...</key>
+		<string>Solicitando sessão…</string>
+		<key>Resume game</key>
+		<string>Voltar ao jogo</string>
+		<key>Rose</key>
+		<string>Rosa</string>
+		<key>Saved sign-ins</key>
+		<string>Contas salvas</string>
+		<key>Search cloud games</key>
+		<string>Buscar jogos na nuvem</string>
+		<key>Session ended</key>
+		<string>Sessão encerrada</string>
+		<key>Show all games</key>
+		<string>Mostrar todos os jogos</string>
+		<key>Show favorite games</key>
+		<string>Mostrar jogos favoritos</string>
+		<key>Show favorites only</key>
+		<string>Mostrar apenas favoritos</string>
+		<key>Show this library</key>
+		<string>Mostrar esta biblioteca</string>
+		<key>Side rails</key>
+		<string>Controles laterais</string>
+		<key>Sign in again</key>
+		<string>Entrar novamente</string>
+		<key>Sign in with Microsoft</key>
+		<string>Entrar com a Microsoft</string>
+		<key>Sign in with Microsoft to open your cloud library.</key>
+		<string>Entre com a Microsoft para abrir sua biblioteca na nuvem.</string>
+		<key>Sign-in cancelled.</key>
+		<string>Login cancelado.</string>
+		<key>Signed in. Loading cloud libraries…</key>
+		<string>Conectado. Carregando bibliotecas na nuvem…</string>
+		<key>Signing in to xCloud...</key>
+		<string>Entrando no Xbox Cloud…</string>
+		<key>Skip game details</key>
+		<string>Pular detalhes do jogo</string>
+		<key>Some accounts unavailable</key>
+		<string>Algumas contas indisponíveis</string>
+		<key>Some libraries could not load. Check Accounts or reload.</key>
+		<string>Algumas bibliotecas não foram carregadas. Confira as contas ou tente recarregar.</string>
+		<key>Sort</key>
+		<string>Ordenar</string>
+		<key>Sort games</key>
+		<string>Ordenar jogos</string>
+		<key>Spotlight</key>
+		<string>Destaques</string>
+		<key>System</key>
+		<string>Sistema</string>
+		<key>The Microsoft Store has no description for this listing.</key>
+		<string>A Microsoft Store não tem uma descrição para este jogo.</string>
+		<key>The Xbox Cloud stream ended with an error.</key>
+		<string>A transmissão do Xbox Cloud terminou com um erro.</string>
+		<key>Theme</key>
+		<string>Tema</string>
+		<key>Tiles</key>
+		<string>Capas</string>
+		<key>Touch controls</key>
+		<string>Controles de toque</string>
+		<key>Use as default</key>
+		<string>Usar como padrão</string>
+		<key>View</key>
+		<string>Exibição</string>
+		<key>Waiting for a server...</key>
+		<string>Aguardando um servidor…</string>
+		<key>With ads</key>
+		<string>Com anúncios</string>
+		<key>Xbox Cloud could not complete the request.</key>
+		<string>O Xbox Cloud não concluiu a solicitação.</string>
+		<key>Xbox Cloud ended the session.</key>
+		<string>O Xbox Cloud encerrou a sessão.</string>
+		<key>You can add this Microsoft account again at any time.</key>
+		<string>Você pode adicionar esta conta Microsoft novamente quando quiser.</string>
+		<key>cloud game</key>
+		<string>jogo na nuvem</string>
+		<key>cloud games</key>
+		<string>jogos na nuvem</string>
+		<key>favorite</key>
+		<string>favorito</string>
+		<key>favorites</key>
+		<string>favoritos</string>
+		<key>saved login expired; please sign in again</key>
+		<string>O login expirou. Entre novamente.</string>
+		<key>★  Favorited</key>
+		<string>★  Favoritado</string>
+		<key>★ Favorites</key>
+		<string>★ Favoritos</string>
+		<key>☆  Favorite</key>
+		<string>☆  Favoritar</string>
+		<key>☆ Favorites</key>
+		<string>☆ Favoritos</string>
+		<key>Streaming</key>
+		<string>Transmissão</string>
+		<key>Resolution</key>
+		<string>Resolução</string>
+		<key>Frame rate</key>
+		<string>Taxa de quadros</string>
+		<key>Video bitrate</key>
+		<string>Taxa de bits do vídeo</string>
+		<key>Nerd stats</key>
+		<string>Estatísticas avançadas</string>
+		<key>Stats</key>
+		<string>Estatísticas</string>
+		<key>Applies to the next stream. Xbox Cloud determines the delivered quality.</key>
+		<string>Aplica-se à próxima transmissão. O Xbox Cloud determina a qualidade recebida.</string>
+		<key>Wi-Fi signal · %@</key>
+		<string>Sinal Wi-Fi · %@</string>
+		<key>Unavailable</key>
+		<string>Indisponível</string>
+		<key>Waiting for stream data</key>
+		<string>Aguardando dados da transmissão</string>
+		<key>No video packets for %.1f s</key>
+		<string>Sem pacotes de vídeo há %.1f s</string>
+		<key>Packet loss %@ · %u dropped frames</key>
+		<string>Perda de pacotes %@ · %u quadros descartados</string>
+		<key>Leave game</key>
+		<string>Sair do jogo</string>
+		<key>End this streaming session?</key>
+		<string>Encerrar esta transmissão?</string>
+		<key>Stop casting</key>
+		<string>Parar de transmitir</string>
+		<key>Connecting…</key>
+		<string>Conectando…</string>
+		<key>Choose a display</key>
+		<string>Escolha uma tela</string>
+		<key>No Chromecast found on this network.</key>
+		<string>Nenhum Chromecast encontrado nesta rede.</string>
+		<key>Game picture on Chromecast</key>
+		<string>Imagem do jogo no Chromecast</string>
+		<key>Cast receiver timed out.</key>
+		<string>O Chromecast demorou demais para responder.</string>
+		<key>Cast receiver disconnected.</key>
+		<string>O Chromecast foi desconectado.</string>
+		<key>Cast receiver stopped acknowledging video.</key>
+		<string>O Chromecast parou de confirmar o recebimento do vídeo.</string>
+		<key>Could not reach the Cast receiver.</key>
+		<string>Não foi possível acessar o Chromecast.</string>
+		<key>The receiver could not start mirroring.</key>
+		<string>O Chromecast não conseguiu iniciar a transmissão.</string>
+		<key>The receiver rejected H.264 and Opus.</key>
+		<string>O Chromecast recusou H.264 e Opus.</string>
+		<key>Could not open the Cast connection.</key>
+		<string>Não foi possível abrir a conexão com o Chromecast.</string>
+		<key>Connect to %@</key>
+		<string>Conectar a %@</string>
+		<key>Enter IP address</key>
+		<string>Digitar endereço IP</string>
+		<key>No Chromecast found automatically.</key>
+		<string>Nenhum Chromecast encontrado automaticamente.</string>
+		<key>Enter the Chromecast's IPv4 address on this network.</key>
+		<string>Digite o endereço IPv4 do Chromecast nesta rede.</string>
+		<key>Connect</key>
+		<string>Conectar</string>
+		<key>Enter a valid IPv4 address.</key>
+		<string>Digite um endereço IPv4 válido.</string>
+		<key>Connect via USB relay</key>
+		<string>Conectar por USB</string>
+	</dict>
+</dict>
+</plist>
