@@ -14,13 +14,13 @@ If the icon does not appear, refresh the icon cache using your package manager o
 
 ### Package verification
 
-The APT feed publishes signed `InRelease` and `Release.gpg` files. Its [public key](https://sabino.pro/orbit-play/apt/orbit-apt-key.gpg) has fingerprint `3A80 E020 02F6 5744 1C55 7398 8391 E86F 7AA6 AA95`. Some package managers may require separate key enrollment. A recent APT CLI can use a source-specific key under a path readable by its download user.
+The APT feed publishes signed `InRelease` and `Release.gpg` files. Its [public key](https://sabino.pro/orbit-play/apt/orbit-apt-key.gpg) has fingerprint `3A80 E020 02F6 5744 1C55 7398 8391 E86F 7AA6 AA95`. Some package managers may require separate key enrollment. Download the key over HTTPS and verify its fingerprint before importing it. A recent APT CLI can use a source-specific key under a path readable by its download user.
 
 ```text
 deb [signed-by=/usr/share/keyrings/orbit-apt-key.gpg] https://sabino.pro/orbit-play/apt/ ./
 ```
 
-If your legacy APT does not support `signed-by`, use the [release checksums](https://github.com/sabino/orbit-play/releases) to verify a manually downloaded package. A `firmware` virtual package and `uikittools` are required. The app does not require AppSync for the rootful APT install.
+Cydia’s APT 0.7 can verify the detached `Release.gpg` signature using a trusted keyring. If it prompts for the key, a device administrator can import the verified key with `apt-key add /path/to/orbit-apt-key.gpg`. A direct `.deb` with published SHA-256 checksums is available from the [release page](https://github.com/sabino/orbit-play/releases). A `firmware` virtual package and `uikittools` are required. The app does not require AppSync for the rootful APT install.
 
 ### IPA availability
 
@@ -45,12 +45,12 @@ The release's `orbit-play-0.5.0-source.tar.gz` includes the full matching projec
 
 Orbit Play is based on [green-nx](https://github.com/rmrf404/green-nx) at revision `b52dd73` and distributed under its [GNU GPL version 3 license](LICENSE). Xbox and Xbox Cloud Gaming identify Microsoft's services. Orbit Play is an independent client and has no affiliation with Microsoft.
 
-### Legacy HTTPS troubleshooting
+## Legacy HTTPS troubleshooting
 
 APT needs a current CA bundle to validate the Pages connection. If it reports `No system certificates available`, install the CA bundle provided by your jailbreak bootstrap. With a current PEM bundle already on the device, you can also configure it only for this host in APT 2.x:
 
 ```text
-Acquire::https::CAInfo::sabino.pro "/path/to/current/ca-bundle.pem";
+Acquire::https::sabino.pro::CAInfo "/path/to/current/ca-bundle.pem";
 ```
 
 The signed feed and the direct `.deb` use the same package. For a device whose package manager cannot negotiate HTTPS, fetch the `.deb` and `SHA256SUMS` on a current computer, verify the checksum, and transfer the package to the iPad for installation. Keep certificate verification enabled.
