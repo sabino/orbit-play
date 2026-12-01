@@ -4,6 +4,12 @@ Orbit Play is an independent, open-source Xbox Cloud Gaming client for 32-bit iP
 
 [Install and usage guide](https://sabino.pro/orbit-play/) · [Releases and matching source archives](https://github.com/sabino/orbit-play/releases) · [Report an issue](https://github.com/sabino/orbit-play/issues)
 
+## Screenshots
+
+[![Orbit Play game library in Big Picture with an offline sample catalog](https://sabino.pro/orbit-play/media/big-picture.jpg)](https://sabino.pro/orbit-play/#preview)
+
+[Browse four screenshots and a silent walkthrough](https://sabino.pro/orbit-play/#preview). These were captured on the original iPad mini using an offline sample library with fictional games.
+
 ## Install with Zebra or Cydia
 
 1. On the jailbroken iPad, open **Sources** in Zebra or Cydia and add `https://sabino.pro/orbit-play/apt/`.

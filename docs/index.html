@@ -21,13 +21,42 @@
   <main class="orbit-shell">
     <div class="orbit-hero">
       <div><p class="orbit-label">SYSTEMS LAB · ARMV7 / IOS 9</p><h1>Orbit Play</h1><p class="orbit-lead">An open-source Xbox Cloud Gaming client for the original iPad mini.</p>
-        <div class="orbit-actions"><a class="orbit-primary" href="#install">Install with Zebra or Cydia</a><a href="https://github.com/sabino/orbit-play">Source on GitHub</a></div>
+        <div class="orbit-actions"><a class="orbit-primary" href="#install">Install with Zebra or Cydia</a><a href="#preview">Screenshots</a><a href="https://github.com/sabino/orbit-play">Source on GitHub</a></div>
       </div>
       <img src="https://sabino.pro/orbit-play/icon.png" width="152" height="152" alt="">
     </div>
     <section class="orbit-panel" id="install"><h2>Install with Zebra or Cydia</h2><p class="orbit-label">Jailbroken iPad · iOS 9 · 32-bit</p><ol><li>Open <strong>Sources</strong> in Zebra or Cydia and add the URL below.</li><li>Refresh the source and install <strong>Orbit Play</strong>.</li><li>Open Orbit Play and follow the Microsoft sign-in prompt on a modern browser.</li></ol>
       <p><code class="orbit-feed">https://sabino.pro/orbit-play/apt/</code></p>
       <div class="orbit-actions"><a href="https://sabino.pro/orbit-play/apt/debs/orbit-play_0.5.0_iphoneos-arm.deb">Download .deb</a><a href="https://sabino.pro/orbit-play/apt/orbit-apt-key.gpg">Signing key</a></div>
+    </section>
+    <section class="orbit-panel" id="preview" aria-labelledby="preview-title">
+      <h2 id="preview-title">Orbit Play on iPad mini</h2>
+      <p>Captured on iOS 9.3.5 using an offline sample library. Game art and titles are fictional.</p>
+      <div class="orbit-gallery">
+        <figure>
+          <a href="/orbit-play/media/tiles.jpg"><img src="/orbit-play/media/tiles.jpg" alt="Game library in the tiles view" width="1024" height="768" loading="lazy"></a>
+          <figcaption>Browse and filter the library</figcaption>
+        </figure>
+        <figure>
+          <a href="/orbit-play/media/big-picture.jpg"><img src="/orbit-play/media/big-picture.jpg" alt="Big Picture with a large cover, the game carousel, and controller shortcuts" width="1024" height="768" loading="lazy"></a>
+          <figcaption>Browse in Big Picture</figcaption>
+        </figure>
+        <figure>
+          <a href="/orbit-play/media/details.jpg"><img src="/orbit-play/media/details.jpg" alt="Aphelion Run details with cover art, description, and the Play and Favorite buttons" width="1024" height="768" loading="lazy"></a>
+          <figcaption>Open a game’s details</figcaption>
+        </figure>
+        <figure>
+          <a href="/orbit-play/media/controls.jpg"><img src="/orbit-play/media/controls.jpg" alt="Touch controls arranged in a dock below the preview game picture" width="1024" height="768" loading="lazy"></a>
+          <figcaption>Preview the touch-control layout</figcaption>
+        </figure>
+      </div>
+      <div class="orbit-video">
+        <h3>Watch the silent walkthrough</h3>
+        <video controls muted playsinline preload="none" poster="/orbit-play/media/tiles.jpg" width="1024" height="768" aria-label="Watch the silent walkthrough">
+          <source src="/orbit-play/media/walkthrough.mp4" type="video/mp4">
+          <a href="/orbit-play/media/walkthrough.mp4">Watch the silent walkthrough (MP4)</a>
+        </video>
+      </div>
     </section>
     <section class="orbit-panel"><h2>Play on the iPad</h2><p>Browse your game library, save favorites, switch accounts, and choose touch or compatible controller input. Start at 720p and 30 fps. The service determines which games and streaming quality your account can use.</p><a href="https://github.com/sabino/orbit-play/blob/main/ios/README.md">Build and feature guide</a></section>
     <section class="orbit-panel"><h2>IPA for personal signing</h2><p>The release includes an unsigned ARMv7 IPA for Apple development signing. A compatible signing tool, Apple certificate and provisioning profile are required. Installation on stock iOS 9 has yet to be validated.</p><a href="https://github.com/sabino/orbit-play/releases/latest">Releases and matching source</a></section>
